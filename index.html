@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>小嶋健太 | ToCマーケター ポートフォリオ</title>
+<style>
+  :root{
+    --navy:#0f2a4a; --blue:#1e5eff; --sky:#eaf1ff; --ink:#1b2430; --sub:#5b6675;
+    --line:#e3e8f0; --bg:#f7f9fc; --card:#ffffff; --accent:#ff8a3d;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:15px}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  /* hero */
+  header{background:linear-gradient(135deg,var(--navy) 0%,#153d6e 60%,#1e5eff 130%);color:#fff;padding:64px 0 56px}
+  .role{font-size:13px;letter-spacing:.18em;color:#9fc0ff;font-weight:600}
+  h1{font-size:30px;margin:10px 0 6px;letter-spacing:.02em}
+  .lead{font-size:16px;color:#dce8ff;max-width:640px}
+  .tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+  .tag{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:4px 12px;font-size:12.5px;font-weight:600}
+  /* sections */
+  section{padding:52px 0}
+  section:nth-of-type(even){background:#fff}
+  h2{font-size:21px;color:var(--navy);margin-bottom:6px;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:6px;height:22px;background:var(--blue);border-radius:2px}
+  .sec-sub{color:var(--sub);font-size:13.5px;margin-bottom:26px}
+  /* menu */
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+  .menu{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--blue);padding:18px 16px}
+  .menu h3{font-size:15px;color:var(--navy);margin-bottom:6px}
+  .menu p{font-size:13px;color:var(--sub)}
+  .offer{margin-top:20px;background:var(--sky);border:1px solid #c9dbff;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+  .offer .badge{flex-shrink:0;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:3px;margin-top:2px}
+  .offer p{font-size:13.5px}
+  /* cases */
+  .case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+  .case{background:var(--card);border:1px solid var(--line);padding:20px}
+  .case .ind{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.04em}
+  .case h3{font-size:15.5px;color:var(--navy);margin:4px 0 10px;line-height:1.5}
+  .case dl{font-size:13px}
+  .case dt{color:var(--sub);font-weight:600;font-size:12px;margin-top:8px}
+  .case dd{margin-left:0}
+  .kpi{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:13px}
+  .kpi b{color:var(--blue);font-size:15px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+  .chip{background:var(--sky);color:var(--navy);font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:3px}
+  /* story */
+  .story{background:var(--card);border:1px solid var(--line);padding:26px 24px}
+  .steps{counter-reset:s;margin-top:14px}
+  .step{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .step:last-child{border-bottom:none}
+  .step::before{counter-increment:s;content:counter(s);flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
+  .step b{color:var(--navy);display:block;font-size:13.5px}
+  .step p{font-size:13.5px;color:var(--sub)}
+  .result-band{margin-top:18px;background:var(--navy);color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px 32px;font-size:13.5px}
+  .result-band b{color:#8fd0ff;font-size:17px}
+  /* demo */
+  .demo-box{background:var(--card);border:1px solid var(--line);padding:24px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+  .demo-box .note{font-size:12.5px;color:var(--sub);margin-top:6px}
+  .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 26px;border-radius:4px}
+  .btn:hover{opacity:.88}
+  .cred{font-size:13px;background:var(--sky);padding:6px 12px;border-radius:4px;font-family:Menlo,Consolas,monospace}
+  /* ai */
+  .ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+  .ai{background:var(--card);border:1px solid var(--line);padding:16px}
+  .ai h3{font-size:14px;color:var(--navy);margin-bottom:4px}
+  .ai p{font-size:12.5px;color:var(--sub)}
+  /* terms */
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:10px 14px;text-align:left;vertical-align:top}
+  th{background:var(--sky);color:var(--navy);width:32%;font-size:13px}
+  /* trust */
+  .trust li{list-style:none;padding:8px 0 8px 26px;position:relative;font-size:13.5px;border-bottom:1px solid var(--line)}
+  .trust li::before{content:"✓";position:absolute;left:2px;color:var(--blue);font-weight:700}
+  /* frameworks */
+  .fw-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+  .fw{background:var(--card);border:1px solid var(--line);padding:18px;display:flex;flex-direction:column}
+  .fw h3{font-size:14.5px;color:var(--navy);margin-bottom:14px}
+  .fw-ex{font-size:12.5px;color:var(--sub);margin-top:auto;padding-top:12px;border-top:1px dashed var(--line)}
+  .diag{margin-bottom:14px}
+  .fw-wide{grid-column:1/-1}
+  .hfun-scroll{overflow-x:auto}
+  .hfun{display:flex;align-items:center;min-width:620px}
+  .hfun .hstage{display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;border-radius:3px;text-align:center;flex:0 0 13%;line-height:1.3}
+  .hfun .hstage b{font-size:15px}
+  .hfun .hstage small{font-size:9.5px;font-weight:600;opacity:.9}
+  .hfun .hlev{flex:1;text-align:center;font-size:10.5px;color:var(--sub);line-height:1.5;padding:0 6px}
+  .hfun .hlev b{display:block;color:var(--blue);font-size:13px;line-height:1.2}
+  .stp{display:flex;flex-direction:column;gap:12px}
+  .stp .srow{display:flex;gap:12px;align-items:center}
+  .mini{flex:0 0 62px}
+  .mini-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2px;width:62px;height:50px}
+  .mini-grid div{border-radius:1px}
+  .mini-grid.seg div:nth-child(1){background:#c9d9ef}.mini-grid.seg div:nth-child(2){background:#a9c4e6}
+  .mini-grid.seg div:nth-child(3){background:#8fb2dd}.mini-grid.seg div:nth-child(4){background:#d9e5f4}
+  .mini-grid.tgt div{background:#e4eaf3}.mini-grid.tgt .on{background:var(--navy)}
+  .pmap{position:relative;width:62px;height:50px;border-left:2px solid #9aa4b2;border-bottom:2px solid #9aa4b2}
+  .pmap i{position:absolute;width:8px;height:8px;border-radius:50%;background:#b9c3d2}
+  .pmap i.me{background:var(--blue);width:10px;height:10px;box-shadow:0 0 0 3px rgba(30,94,255,.22)}
+  .stp .stxt{font-size:11.5px;color:var(--sub);line-height:1.55}
+  .stp .stxt b{display:block;color:var(--navy);font-size:12.5px}
+  .rfm-wrap{display:flex;gap:8px;align-items:stretch}
+  .rfm-y{display:flex;flex-direction:column;justify-content:space-between;align-items:center;font-size:10px;color:var(--sub);font-weight:600}
+  .rfm-y .ylab{writing-mode:vertical-rl;color:var(--ink);font-weight:700}
+  .rfm-body{flex:1}
+  .rfm-grid-wrap{position:relative}
+  .rfm-lift{position:absolute;left:16%;bottom:24%;width:52%;height:3px;background:var(--blue);transform:rotate(-27deg);transform-origin:left center;border-radius:2px;opacity:.9}
+  .rfm-lift::after{content:"";position:absolute;right:-9px;top:-5.5px;border:7px solid transparent;border-left-color:var(--blue)}
+  .rfm-lift span{position:absolute;left:26%;top:-17px;font-size:10px;font-weight:700;color:var(--blue);white-space:nowrap}
+  .rfm-note{font-size:10.5px;color:var(--sub);margin-top:7px;line-height:1.5}
+  .rfm{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+  .rfm div{padding:9px 2px;text-align:center;font-size:10.5px;font-weight:600;border-radius:2px;background:#eef2f8;color:var(--sub)}
+  .rfm .c-loyal{background:var(--navy);color:#fff}
+  .rfm .c-new{background:var(--sky);color:var(--navy)}
+  .rfm .c-risk{background:#ffe9d9;color:#9a4b00}
+  .rfm .c-lost{background:#f0f0f2;color:#8a8f99}
+  .rfm-x{display:flex;justify-content:space-between;font-size:10px;color:var(--sub);font-weight:600;margin:5px 0 0 24px}
+  .rfm-x .xlab{color:var(--ink);font-weight:700}
+  .ltv-chart{position:relative}
+  .cpa-line{position:absolute;left:0;right:0;bottom:52%;border-top:2px dashed #c25454;z-index:2}
+  .cpa-line span{position:absolute;left:0;top:-16px;font-size:10px;color:#c25454;font-weight:700}
+  .stair{display:flex;align-items:flex-end;gap:6px;height:104px}
+  .stair div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;color:#fff;font-size:10.5px;font-weight:600;text-align:center;border-radius:2px 2px 0 0;padding-bottom:6px;line-height:1.4}
+  .stair .neg{height:36%;background:#c25454}
+  .stair .mid{height:62%;background:#5b8fd6}
+  .stair .pos{height:100%;background:var(--navy)}
+  .stair-base{border-top:2px solid var(--ink);margin-top:0;padding-top:4px;font-size:10px;color:var(--sub);display:flex;justify-content:space-between}
+  .ladder{display:flex;flex-direction:column;gap:4px}
+  .ladder div{padding:7px 12px;font-size:11.5px;border-radius:2px;background:#eef2f8;color:#8a8f99;text-decoration:line-through}
+  .ladder .hi{background:var(--navy);color:#fff;font-weight:700;text-decoration:none}
+  .fourp{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+  .fourp div{background:var(--sky);border:1px solid #c9dbff;padding:10px 6px;text-align:center;font-size:11px;line-height:1.5}
+  .fourp b{display:block;color:var(--navy);font-size:12.5px}
+  /* analysis lens */
+  .lens-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;counter-reset:lens}
+  .lens{background:var(--card);border:1px solid var(--line);padding:18px 16px;position:relative}
+  .lens::before{counter-increment:lens;content:"0" counter(lens);font-size:22px;font-weight:800;color:var(--sky);-webkit-text-stroke:1px var(--blue);position:absolute;top:12px;right:14px;line-height:1}
+  .lens h3{font-size:14.5px;color:var(--navy);margin-bottom:6px;padding-right:40px}
+  .lens p{font-size:12.5px;color:var(--sub)}
+  footer{background:var(--navy);color:#b9c8dc;text-align:center;padding:28px 20px;font-size:12px;line-height:2}
+  @media(max-width:640px){h1{font-size:24px}.demo-box{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="role">ToC MARKETER — EC GROWTH &amp; AI-DRIVEN OPERATIONS</div>
+    <h1>小嶋 健太</h1>
+    <p class="lead">EC・D2Cブランドの<strong>戦略設計から広告運用・分析・レポーティングまで一気通貫</strong>。分析と定型業務はAIで自動化し、限られた稼働時間を「成果につながる意思決定」に集中させるマーケターです。</p>
+    <div class="tags">
+      <span class="tag">AIDMA / ファネル設計</span><span class="tag">CRM / LTV</span><span class="tag">EC運営</span><span class="tag">オンラインショップ立ち上げ</span><span class="tag">販促・運用型広告</span><span class="tag">AI活用・自動化</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>提供できること</h2>
+    <p class="sec-sub">「戦略だけ」でも「実行だけ」でもなく、必要な範囲を切り出してお任せいただけます。</p>
+    <div class="menu-grid">
+      <div class="menu"><h3>① EC出店・参入戦略</h3><p>市場・キーワード調査、商品選定、販売シミュレーション、PL・KPI設計。楽天・Amazon・TikTok Shopの立ち上げ実績。</p></div>
+      <div class="menu"><h3>② 運用型広告の戦略・分析</h3><p>楽天RPP/TDA・Amazon広告・Meta・Googleのターゲティング設計、ROAS/TACoS管理、レポーティング体制構築。</p></div>
+      <div class="menu"><h3>③ CRM・LTV設計</h3><p>RFM分析・顧客セグメント設計、メルマガ制作（薬機法・景表法チェック込み）、定期通販のリピート設計。</p></div>
+      <div class="menu"><h3>④ AIによる分析自動化</h3><p>複数チャネルの売上・広告データを統合するダッシュボード構築、月次レポートの自動化。「人が数字を集める時間」をゼロに。</p></div>
+    </div>
+    <div class="offer">
+      <span class="badge">初回オファー</span>
+      <p><strong>AI無料診断: </strong>貴社のEC・広告アカウントの現状をAIで分析し、課題と打ち手を無料でレポートします。<strong>診断結果をご覧いただいた上で、時給（6,000円以上）をご相談・ご設定いただけます。</strong>品質を先に確認してから発注できる仕組みです。<br><span style="font-size:12px;color:var(--sub)">※管理画面へのアクセスやデータのお預かりが必要な詳細診断は、NDA締結後に実施します。</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>実績</h2>
+    <p class="sec-sub">守秘義務のため、ブランド名は匿名化し数値は開示可能な範囲で記載しています。詳細は面談でご説明します。</p>
+    <div class="case-grid">
+
+      <div class="case">
+        <div class="ind">美容D2C（スキンケア・年商数億円規模）｜グロース期</div>
+        <h3>マルチチャネルEC運営 — 統合ダッシュボード・広告運用分析・CRM</h3>
+        <dl>
+          <dt>担当チャネル・領域</dt><dd><div class="chips"><span class="chip">楽天</span><span class="chip">Amazon</span><span class="chip">自社EC（Shopify）</span><span class="chip">Qoo10</span><span class="chip">Yahoo!ショッピング</span><span class="chip">CRM</span></div></dd>
+          <dt>課題</dt><dd>チャネルごとに数値が分断され、意思決定が遅い。Amazonはセール割引依存でチャネル利益が赤字。CRM施策の制作リソースと薬機法リスク管理も不足</dd>
+          <dt>施策</dt><dd>全チャネルの売上・広告・CRMデータを連結する統合ダッシュボードを構築し、月次レポーティングを自動化。楽天RPP広告の運用分析、AmazonのTACoS基準でのセール割引適正化（→下記ストーリー）、RFM分析による顧客セグメント配信とメルマガ制作体制（薬機法チェック込み）を整備</dd>
+        </dl>
+        <div class="kpi">販売収益 <b>+120%</b>（前年比）／EBITDA <b>15%→22%</b> に改善／楽天RPP ROAS <b>5.0倍</b>／Amazonセール前後の販売収益 <b>+30%</b>（前年比）・チャネル利益 赤字→<b>+10%</b>に黒字転換／45ヶ月・約2億円分の売上データを統合</div>
+      </div>
+
+      <div class="case">
+        <div class="ind">まつげ美容液ブランド（高単価・低認知）｜楽天開設〜グロース</div>
+        <h3>楽天出店の立ち上げとECモールPL管理・新規獲得運用</h3>
+        <dl>
+          <dt>担当チャネル</dt><dd><div class="chips"><span class="chip">Amazon</span><span class="chip">楽天</span><span class="chip">TikTok Shop</span></div></dd>
+          <dt>役割</dt><dd>楽天店舗の開設から、ECモールのPL設計・管理まで担当</dd>
+          <dt>課題</dt><dd>楽天広告が前年比−25%、指名キーワード依存で新規が獲得できない。指名検索数も低下傾向</dd>
+          <dt>施策</dt><dd>価格・レビューで大手に勝てないカテゴリ検索を避け、「40〜50代×高単価エイジング美容購買層」を狙うカテゴリ回避型ターゲティングを設計し、バナー制作（AI画像生成）・入稿まで実行。指名検索数の低下にはGMV-Max運用でインプレッションを確保し、セッション数を増加</dd>
+        </dl>
+        <div class="kpi">EC売上 <b>+110%</b>（前年比）／LTV前提のKPI再設計で獲得投資を継続可能に</div>
+      </div>
+
+      <div class="case">
+        <div class="ind">子ども向け食品D2C｜新チャネル参入</div>
+        <h3>TikTok Shop参入と「認知→指名検索→購買」ファネル設計</h3>
+        <dl>
+          <dt>担当チャネル</dt><dd><div class="chips"><span class="chip">TikTok Shop</span><span class="chip">Amazon</span><span class="chip">アフィリエイト</span><span class="chip">SNS UGC投稿</span></div></dd>
+          <dt>課題</dt><dd>低認知の新興ブランド。認知施策の効果が売上で測れない</dd>
+          <dt>施策</dt><dd>アフィリエイト投稿の二次利用×GMV-Maxの低コスト参入モデルを設計。ギフティングによるUGC施策を展開し、「指名検索数（GSC＋Amazon）」を中間KPIに置いて認知→検索→購買のファネル全体を月次計測。UGC投稿のインプレッション数と指名検索数の相関をレポーティングで定量分析し、相関の高いInstagram投稿に施策を特化</dd>
+        </dl>
+        <div class="kpi">自社ECの指名検索数 <b>+8%/月</b>・売上 <b>+10%/月</b>／指名検索数（GSC＋Amazon合計）12ヶ月累計 <b>+57.6%</b>／薬機法・景表法・ステマ規制対応込みで設計</div>
+      </div>
+
+      <div class="case">
+        <div class="ind">健康食品・コスメ 複数社｜運用体制構築</div>
+        <h3>Meta・Google広告レポートの自動化（マルチクライアント）</h3>
+        <dl>
+          <dt>担当チャネル</dt><dd><div class="chips"><span class="chip">Meta広告</span><span class="chip">Google広告</span></div></dd>
+          <dt>課題</dt><dd>クライアント・商品別のレポート作成に毎月大きな工数がかかる</dd>
+          <dt>施策</dt><dd>広告データをAPIで日次取得し、商品別レポートを自動生成するシステムを構築。納品前の数値検算QAフローまで整備</dd>
+        </dl>
+        <div class="kpi">毎月のレポート作成の手作業を自動化し、分析・提案に時間を再配分。<b>複数クライアントで継続運用中</b></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>課題解決ストーリー</h2>
+    <p class="sec-sub">数字が悪化したとき、どう考えて立て直すか。実例をひとつ紹介します。</p>
+    <div class="story">
+      <div class="ind" style="font-size:12px;font-weight:700;color:var(--blue)">美容D2C｜セール割引依存からの脱却</div>
+      <div class="steps">
+        <div class="step"><div><b>状況</b><p>年間PLを精査すると、売上は伸びているのにチャネル利益が赤字だった。</p></div></div>
+        <div class="step"><div><b>当初の打ち手と仮説</b><p>セッション獲得を目的に、大型セールで大幅割引を実施していた（集客→ランキング→通常期売上につながる想定）。</p></div></div>
+        <div class="step"><div><b>結果（失敗）</b><p>大幅割引による利益率低下に加え、セール前後の買い控えが発生。年間でチャネル利益が赤字に。</p></div></div>
+        <div class="step"><div><b>原因分析</b><p>評価指標がセッション・売上に偏り、TACoS（広告費÷総売上）や利益で施策を評価していなかった。深い割引が「セールでしか買わない」購買行動を定着させていた。</p></div></div>
+        <div class="step"><div><b>修正</b><p>TACoSと利益を判断基準に、大型セールの割引を段階的に見直し。1年かけて割引率を20%前後に適正化。</p></div></div>
+        <div class="step"><div><b>学び</b><p>集客KPI（セッション）単体で施策を評価せず、TACoS・チャネル利益ベースで意思決定する。</p></div></div>
+      </div>
+      <div class="result-band"><span>セール前後の販売収益 <b>+30%</b></span><span>チャネル利益 <b>+10%</b> に改善</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>フレームワークと活用例</h2>
+    <p class="sec-sub">型に当てはめるためではなく、意思決定を速く・ぶれなくするために使います。</p>
+    <div class="fw-grid">
+
+      <div class="fw fw-wide">
+        <h3>AIDMA／パーチェスファネル</h3>
+        <div class="diag hfun-scroll">
+          <div class="hfun">
+            <div class="hstage" style="height:96px;background:#0f2a4a"><b>A</b><small>Attention<br>認知</small></div>
+            <div class="hlev"><b>→</b>UGC・アフィリエイト投稿の二次利用広告</div>
+            <div class="hstage" style="height:82px;background:#173f6d"><b>I</b><small>Interest<br>興味・関心</small></div>
+            <div class="hlev"><b>→</b>レビュー・口コミ・比較コンテンツ</div>
+            <div class="hstage" style="height:70px;background:#1e5391"><b>D</b><small>Desire<br>欲求</small></div>
+            <div class="hlev"><b>→</b>リターゲティング・投稿の反復接触</div>
+            <div class="hstage" style="height:58px;background:#2767b6"><b>M</b><small>Memory<br>記憶</small></div>
+            <div class="hlev"><b>→</b>指名検索からECへ<br>（中間KPI: 指名検索数）</div>
+            <div class="hstage" style="height:48px;background:#1e5eff"><b>A</b><small>Action<br>購買</small></div>
+          </div>
+        </div>
+        <p class="fw-ex">ファネルのどの段の間が詰まっているかを特定し、その間を引き上げる手法に投資を集中。認知施策と購買の間は「指名検索数」で計測（子ども向け食品D2C: TikTok Shop×Amazon）</p>
+      </div>
+
+      <div class="fw">
+        <h3>STP</h3>
+        <div class="diag stp">
+          <div class="srow">
+            <div class="mini"><div class="mini-grid seg"><div></div><div></div><div></div><div></div></div></div>
+            <div class="stxt"><b>S セグメンテーション</b>市場を年代×価格帯×購買行動で分ける →「市場にどんな顧客グループがあるか」がわかる</div>
+          </div>
+          <div class="srow">
+            <div class="mini"><div class="mini-grid tgt"><div></div><div class="on"></div><div></div><div></div></div></div>
+            <div class="stxt"><b>T ターゲティング</b>その中から狙う層を選ぶ →「どの層なら勝てるか」がわかる（例: 40〜50代×高単価美容購買層）</div>
+          </div>
+          <div class="srow">
+            <div class="mini"><div class="pmap"><i style="left:10px;top:28px"></i><i style="left:26px;top:14px"></i><i class="me" style="right:6px;top:4px"></i></div></div>
+            <div class="stxt"><b>P ポジショニング</b>競合との位置関係を決める →「選んだ層に何と言えば選ばれるか」がわかる（例: 安全性×年齢ケア）</div>
+          </div>
+        </div>
+        <p class="fw-ex">顕在カテゴリで価格競争に勝てない高単価商材を再セグメントし、安全性訴求で再ポジショニング（まつげ美容液）</p>
+      </div>
+
+      <div class="fw">
+        <h3>RFM分析</h3>
+        <div class="diag">
+          <div class="rfm-wrap">
+            <div class="rfm-y"><span>高</span><span class="ylab">R 直近性</span><span>低</span></div>
+            <div class="rfm-body">
+              <div class="rfm-grid-wrap">
+                <div class="rfm">
+                  <div class="c-new">新規</div><div>育成</div><div class="c-loyal">ロイヤル</div>
+                  <div></div><div></div><div></div>
+                  <div class="c-lost">休眠</div><div></div><div class="c-risk">離脱予備軍</div>
+                </div>
+                <div class="rfm-lift"><span>引き上げ</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="rfm-x"><span>低</span><span class="xlab">F 購買頻度</span><span>高</span></div>
+          <div class="rfm-note">M（購買金額）は、注力すべきR×Fセグメントの優先度判断に活用</div>
+        </div>
+        <p class="fw-ex">R×Fで顧客をセグメントし、右上（ロイヤル）へ引き上げる配信をセグメント別に設計。Mで注力セグメントを決定（美容D2Cの顧客セグメント配信）</p>
+      </div>
+
+      <div class="fw">
+        <h3>LTV／ユニットエコノミクス</h3>
+        <div class="diag">
+          <div class="ltv-chart">
+            <div class="cpa-line"><span>損益分岐（CPA）</span></div>
+            <div class="stair">
+              <div class="neg">初回<br>赤字</div>
+              <div class="mid">リピート<br>回収</div>
+              <div class="pos">継続<br>LTVで黒字</div>
+            </div>
+          </div>
+          <div class="stair-base"><span>購入回数 →</span><span>累積収益</span></div>
+        </div>
+        <p class="fw-ex">初回CPA単独では赤字の高単価・定期通販商材を、リピート率・LTV基準の投資判断に転換（まつげ美容液・定期通販のKPI再設計）</p>
+      </div>
+
+      <div class="fw">
+        <h3>TACoS／PL基準の意思決定</h3>
+        <div class="diag ladder">
+          <div>セッションで評価する</div>
+          <div>売上だけで評価する</div>
+          <div class="hi">✓ TACoS（広告費÷総売上）と利益で意思決定</div>
+        </div>
+        <p class="fw-ex">集客指標ではなくTACoSとチャネル利益で販促を評価し、セール割引率を適正化（美容D2C: チャネル利益の黒字転換・EBITDA改善）</p>
+      </div>
+
+      <div class="fw">
+        <h3>4P</h3>
+        <div class="diag fourp">
+          <div><b>Product</b>品揃え・商品選定</div>
+          <div><b>Price</b>価格・割引設計</div>
+          <div><b>Place</b>チャネル・販路</div>
+          <div><b>Promotion</b>広告・販促</div>
+        </div>
+        <p class="fw-ex">新チャネル参入・商品企画時に4象限の未決項目を洗い出し、抜け漏れのない参入計画・改善アクションに落とし込む</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>得意とする分析目線</h2>
+    <p class="sec-sub">どのフレームワークを使うときも、この5つの目線で数字を見ています。</p>
+    <div class="lens-grid">
+      <div class="lens"><h3>利益から逆算する</h3><p>売上やセッションが伸びても利益が残らなければ施策は失敗。TACoS・チャネル利益・EBITDAを評価軸に置き、「儲かる構造か」から逆算して打ち手を選びます。</p></div>
+      <div class="lens"><h3>分解して詰まりを特定する</h3><p>売上をアクセス×CVR×客単価、新規/リピート、通常/定期に分解し、どこが原因かを特定してから動く。原因が曖昧なまま施策を打ちません。</p></div>
+      <div class="lens"><h3>中間KPIで因果をつなぐ</h3><p>認知施策と売上のように距離が遠い因果の間に「指名検索数」などの中間指標を置き、効果が見えない施策を検証可能にします。</p></div>
+      <div class="lens"><h3>顧客の構造で見る</h3><p>平均値ではなくRFM・新規/リピート・LTVの構造で「誰からの売上か」を見る。同じ売上でも、顧客構成が違えば打つべき施策は変わります。</p></div>
+      <div class="lens"><h3>数字の定義を疑う</h3><p>集計基準・取得元・期間を揃えてから比較する。定義の違う数字の比較は意思決定を誤らせるため、ダッシュボード構築でも定義の統一から始めます。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>実物を見る — EC統合ダッシュボード（デモ）</h2>
+    <p class="sec-sub">実案件で構築・運用しているダッシュボードを、守秘義務のため<strong>すべて架空のデモデータ</strong>で再現したものです。構造・機能は実物と同一です。</p>
+    <div class="demo-box">
+      <div>
+        <strong>楽天・Amazon・自社ECの売上／広告／RFM・顧客分析を1画面に連結</strong>
+        <div class="note">3階層ドリルダウン（連結→チャネル→商品/広告/CRM/顧客）・月次/日次切替・RFMマトリクス</div>
+        <div class="note" style="margin-top:8px">閲覧専用のデモ環境です（ゲスト用 <span class="cred">ID: demo ／ PW: guest</span>）</div>
+      </div>
+      <a class="btn" href="https://kojima-spec.github.io/ec-dashboard-demo/" target="_blank" rel="noopener">デモを開く →</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>短時間で成果を出せる秘訣</h2>
+    <p class="sec-sub">限られた稼働時間でも成果を出せる理由は、AIによる定型業務の徹底自動化にあります。</p>
+    <div class="ai-grid">
+      <div class="ai"><h3>レポーティング自動化</h3><p>広告・EC売上レポートを自動生成する仕組みを自作・運用。13の再利用可能なワークフローとして体系化。</p></div>
+      <div class="ai"><h3>品質チェックAI</h3><p>数値検算・薬機法/景表法チェック・コンテンツ検証など、9つの専任チェックAIエージェントを構築し納品品質を担保。</p></div>
+      <div class="ai"><h3>クリエイティブ生成</h3><p>AI画像生成による広告バナー・EC商品画像の制作フォーマットを構築し、複数ブランドに展開。</p></div>
+      <div class="ai"><h3>データ基盤</h3><p>複数モールのデータを共通スキーマに正規化し日次自動更新。依頼から最短即日でレポートを提供できる状態を維持。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>稼働条件・料金</h2>
+    <table>
+      <tr><th>稼働時間</th><td>要相談（ご依頼内容・時期に応じて調整します）</td></tr>
+      <tr><th>ミーティング</th><td>平日 朝9:00〜10:00 に対応可能（オンライン）</td></tr>
+      <tr><th>コミュニケーション</th><td>Slack / Chatwork 等。当日中の返信を基本とします</td></tr>
+      <tr><th>料金</th><td>時給 6,000円以上（業務委託）<br><span style="font-size:12.5px;color:var(--sub)">まずは無料のAI診断をご覧いただき、そのアウトプット品質をもとに単価をご相談・ご設定いただけます。</span></td></tr>
+      <tr><th>契約</th><td>業務委託契約・NDA締結に対応します</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>安心してお任せいただくために</h2>
+    <ul class="trust">
+      <li><strong>利益相反の自主基準</strong> — 本業で担当しているクライアントと競合・重複する案件はお受けしません（受注前にチェックを実施）</li>
+      <li><strong>データの取り扱い</strong> — 顧客情報は匿名化（不可逆ハッシュ化）して分析し、個人情報を成果物・公開環境に残さない運用を実案件で徹底しています</li>
+      <li><strong>法令チェック体制</strong> — 美容・健康食品の広告表現は薬機法・景品表示法・健康増進法の観点で配信前に検証します</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div>お問い合わせ・ご依頼は副業マッチングプラットフォームのメッセージからお願いします。</div>
+  <div>掲載実績は守秘義務のためブランド名を匿名化しています。© 2026 Kenta Ojima</div>
+</footer>
+
+</body>
+</html>
